@@ -15,7 +15,6 @@ AI/ML software engineer · Atlanta
 - [Clanker Gauntlet](https://github.com/adityataps/clanker-gauntlet) — AI vs. human fantasy sports simulations. Python, Claude, PostgreSQL, Redis.
 - [Personal portfolio](https://github.com/adityataps/tapshalkar.com) — Knowledge graph + conversational AI. Next.js, FastAPI, Claude, GCP.
 - [Core infrastructure](https://github.com/adityataps/core-infra) — Terraform for GCP project baselines, IAM, and budgets.
-- [SQL knowledge graph](https://github.com/adityataps/sql-knowledge-graph) — Conversational analytics through database graph traversal (WIP).
 - [Immich GPU setup](https://github.com/community-scripts/ProxmoxVE/discussions/8193#discussion-8998596) — Community guide to NVIDIA transcoding and ML on Proxmox.
 
 ## Stack
